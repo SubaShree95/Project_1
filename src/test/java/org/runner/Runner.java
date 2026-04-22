@@ -1,0 +1,23 @@
+package org.runner;
+
+import org.junit.runner.RunWith;
+
+
+import cucumber.api.CucumberOptions;
+import cucumber.api.SnippetType;
+import cucumber.api.junit.Cucumber;
+
+@RunWith(Cucumber.class)
+@CucumberOptions(features = "D:\\eclipse workspace\\Eclipse\\demo_project\\src\\test\\resources",
+                  glue = "org.stepdefinition",
+                  monochrome = true,
+                  dryRun = true,
+                  strict = true,
+                  snippets = SnippetType.CAMELCASE)
+
+
+public class Runner {
+
+	
+}
+ 
